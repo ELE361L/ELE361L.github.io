@@ -2,11 +2,102 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://your-docusaurus-test-site.com/outreach</id>
     <title>ELE361L Blog</title>
-    <updated>2024-03-11T00:00:00.000Z</updated>
+    <updated>2026-04-03T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://your-docusaurus-test-site.com/outreach"/>
     <subtitle>ELE361L Blog</subtitle>
     <icon>https://your-docusaurus-test-site.com/img/tobb_etu_yatay_en.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Merzifon Science High School Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/MFL</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/MFL"/>
+        <updated>2026-04-03T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/MFL1-22227c342b62952f7ad146048749334e.jpeg" width="1280" height="2273" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/MFL2-f717f6d5aed8fe0c6673e6e07ca3bbd6.jpeg" width="1280" height="1706" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/MFL3-2f15e3762223d796c0eb8180824923c2.jpeg" width="2040" height="1530" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/MFL4-627f8ccede0b67f6ee5c2e3fbeb02fb5.jpeg" width="2048" height="1496" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="school visit" term="school visit"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux Winter Camp 2026 - GNU Radio Workshop]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/LKK2</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/LKK2"/>
+        <updated>2026-02-04T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/LKK2-1-3248a1ed965459220b64d06c17c2f1bc.jpeg" width="2048" height="1536" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/LKK2-2-9beb9424bbdde43abaeab9b191e9be6a.jpeg" width="1280" height="2273" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/LKK2-3-933871493c259de9dac558373db96b50.jpeg" width="1280" height="2273" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="workshop" term="workshop"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ergün Öner - Mehmet Öner Anatolian High School Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/EOMOAL</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/EOMOAL"/>
+        <updated>2025-12-25T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/EOMOAL1-781cd95c7faf0116f11bcc36107fd302.jpeg" width="1600" height="1200" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/EOMOAL2-b9f3387fcc90788b61a0a28bec180b48.jpeg" width="1200" height="1600" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/EOMOAL3-aa6d622d4f86b9e2390855050e49093a.jpeg" width="2048" height="1153" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="school visit" term="school visit"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Haydarpaşa Vocational and Technical Anatolian High School Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/HMTAL</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/HMTAL"/>
+        <updated>2025-12-25T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/HMTAL1-6efe1842701422e6373841c62bdb35cb.jpeg" width="1600" height="1200" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/HMTAL2-41704a4cf873ebc345e4f32584c65a79.jpeg" width="2048" height="1153" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/HMTAL3-ea1cf782d99bf0fe8b51234d9cf39d4e.jpeg" width="1600" height="1200" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="school visit" term="school visit"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ankara Yıldırım Beyazıt University Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/AYBU2</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/AYBU2"/>
+        <updated>2025-12-12T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/AYBU2-1-e763b30b5477b7a12a2e64850b5aede8.jpeg" width="1600" height="1200" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/AYBU2-2-240e3ba598fd83563cd627ef6f20c0d4.jpeg" width="1600" height="633" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="university visit" term="university visit"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kilis Science High School Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/KFL</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/KFL"/>
+        <updated>2025-10-24T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/KFL1-9c2a8a9e6f3ae4150dd24b2bb0d2d5c3.jpeg" width="5120" height="3840" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/KFL2-bbaafba48bcde629bd9a4f9449555afb.jpeg" width="1500" height="2000" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/KFL3-45b8985b82b76bb31a4a028f0ba6bcd9.jpeg" width="1126" height="2000" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="school visit" term="school visit"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux Winter Camp 2025 - GNU Radio Workshop]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/LKK1</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/LKK1"/>
+        <updated>2025-02-10T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/LKK1-4d22bf562c4a3f0ad0b6ebd9796df01a.jpeg" width="2048" height="1365" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/LKK2-8f636684bea782ffba80e832696ea339.jpeg" width="2048" height="1153" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/LKK3-9a3fef003f3cdff6a8b428b977f6c487.jpeg" width="1280" height="2273" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/LKK4-f49aa5e77d0e9d7e1ee86c0c2491e1fa.jpeg" width="1280" height="960" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/LKK5-34504612ceddc66a1d0b7e421faf856f.jpeg" width="2048" height="1153" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="workshop" term="workshop"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[İstanbul Atatürk Science High School Visit]]></title>
         <id>https://your-docusaurus-test-site.com/outreach/IAFL1</id>
