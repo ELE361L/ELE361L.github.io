@@ -4,10 +4,19 @@
         <title>ELE361L Blog</title>
         <link>https://your-docusaurus-test-site.com/outreach</link>
         <description>ELE361L Blog</description>
-        <lastBuildDate>Fri, 03 Apr 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 24 Apr 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Artvin Science High School Visit]]></title>
+            <link>https://your-docusaurus-test-site.com/outreach/ARFL</link>
+            <guid>https://your-docusaurus-test-site.com/outreach/ARFL</guid>
+            <pubDate>Fri, 24 Apr 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><img loading="lazy" src="/assets/images/arfl_1-2a27c68a0915b384774048149efa8074.jpeg" width="2048" height="1153" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/arfl_2-227b7f0d7679605f5ed25c8637e8a7d5.jpeg" width="2048" height="1536" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/arfl_3-b712e9945b223cc5c70b060d00a64ae4.jpeg" width="2048" height="1153" class="img_ev3q"></p>]]></content:encoded>
+            <category>outreach</category>
+            <category>school visit</category>
+        </item>
         <item>
             <title><![CDATA[Merzifon Science High School Visit]]></title>
             <link>https://your-docusaurus-test-site.com/outreach/MFL</link>
