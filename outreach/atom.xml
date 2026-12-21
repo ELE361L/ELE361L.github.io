@@ -2,11 +2,37 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://your-docusaurus-test-site.com/outreach</id>
     <title>ELE361L Blog</title>
-    <updated>2026-04-24T00:00:00.000Z</updated>
+    <updated>2026-12-07T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://your-docusaurus-test-site.com/outreach"/>
     <subtitle>ELE361L Blog</subtitle>
     <icon>https://your-docusaurus-test-site.com/img/tobb_etu_yatay_en.png</icon>
+    <entry>
+        <title type="html"><![CDATA[OSTİM Technical University Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/OTU</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/OTU"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/OTU0-570804e7ee9eaa5ba3c74680d910bb9f.jpeg" width="1080" height="1350" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/OTU1-55ddaa9f5854ed546cd2be5ca713dfc1.jpeg" width="4032" height="3024" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/OTU2-d568f589dad2ac39a9cba7b29c404e5a.jpeg" width="3840" height="5120" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/OTU3-8c45364ae92b8f8717ee0ca4a99b471c.jpeg" width="3840" height="5120" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="school visit" term="school visit"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meram Science High School Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/MeramFL</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/MeramFL"/>
+        <updated>2026-10-30T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/MeramFL1-a2efbbd73616b9eb0334eef5b92f23e1.jpeg" width="1600" height="1200" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/MeramFL2-4e0af5124fa5752850c787046b163d32.jpeg" width="1600" height="1600" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/MeramFL3-49351681be9fcabdcb5234fc119aa798.jpeg" width="1600" height="1600" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Murat Sever</name>
+            <uri>https://github.com/murat-sever</uri>
+        </author>
+        <category label="outreach" term="outreach"/>
+        <category label="school visit" term="school visit"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Artvin Science High School Visit]]></title>
         <id>https://your-docusaurus-test-site.com/outreach/ARFL</id>
@@ -112,11 +138,11 @@
         <category label="workshop" term="workshop"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[İstanbul Atatürk Science High School Visit]]></title>
-        <id>https://your-docusaurus-test-site.com/outreach/IAFL1</id>
-        <link href="https://your-docusaurus-test-site.com/outreach/IAFL1"/>
+        <title type="html"><![CDATA[İstanbul Kadıköy Anatolian High School Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/KAL2</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/KAL2"/>
         <updated>2024-03-11T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/IAFL_0-713be9e6803e1bad51011d92e8312ea0.jpg" width="4000" height="3000" class="img_ev3q"></p><p><img loading="lazy" src="/assets/images/IAFL_1-3d6e29058d84d6bb6842c3a08fda6190.jpg" width="4000" height="3000" class="img_ev3q"></p><p><img loading="lazy" src="/assets/images/IAFL_2-424003fa822fea80bd89e8b6e6a9117d.jpg" width="4000" height="3000" class="img_ev3q"></p>]]></content>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/KAL2_1-23f2d26256afa7c58806b4dab4d26c04.jpg" width="1024" height="768" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/KAL2_2-7ab9aae8c04c7aebc7392dea63311d6c.jpg" width="576" height="768" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/KAL2_3-7d2c42a20033af704cd00658f9e46a8f.jpg" width="576" height="768" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/KAL2_4-68c1ce83fb25a0bd89d2ee9ba2e66ad9.jpg" width="576" height="768" class="img_ev3q"></p>]]></content>
         <author>
             <name>Murat Sever</name>
             <uri>https://github.com/murat-sever</uri>
@@ -125,11 +151,11 @@
         <category label="school visit" term="school visit"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[İstanbul Kadıköy Anatolian High School Visit]]></title>
-        <id>https://your-docusaurus-test-site.com/outreach/KAL2</id>
-        <link href="https://your-docusaurus-test-site.com/outreach/KAL2"/>
+        <title type="html"><![CDATA[İstanbul Atatürk Science High School Visit]]></title>
+        <id>https://your-docusaurus-test-site.com/outreach/IAFL1</id>
+        <link href="https://your-docusaurus-test-site.com/outreach/IAFL1"/>
         <updated>2024-03-11T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/KAL2_1-23f2d26256afa7c58806b4dab4d26c04.jpg" width="1024" height="768" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/KAL2_2-7ab9aae8c04c7aebc7392dea63311d6c.jpg" width="576" height="768" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/KAL2_3-7d2c42a20033af704cd00658f9e46a8f.jpg" width="576" height="768" class="img_ev3q"> </p><p><img loading="lazy" src="/assets/images/KAL2_4-68c1ce83fb25a0bd89d2ee9ba2e66ad9.jpg" width="576" height="768" class="img_ev3q"></p>]]></content>
+        <content type="html"><![CDATA[<p><img loading="lazy" src="/assets/images/IAFL_0-713be9e6803e1bad51011d92e8312ea0.jpg" width="4000" height="3000" class="img_ev3q"></p><p><img loading="lazy" src="/assets/images/IAFL_1-3d6e29058d84d6bb6842c3a08fda6190.jpg" width="4000" height="3000" class="img_ev3q"></p><p><img loading="lazy" src="/assets/images/IAFL_2-424003fa822fea80bd89e8b6e6a9117d.jpg" width="4000" height="3000" class="img_ev3q"></p>]]></content>
         <author>
             <name>Murat Sever</name>
             <uri>https://github.com/murat-sever</uri>
